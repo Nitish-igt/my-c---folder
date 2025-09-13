@@ -1,0 +1,2 @@
+
+    cout<<"\n updated array :";

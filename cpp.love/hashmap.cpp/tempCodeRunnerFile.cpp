@@ -1,0 +1,1 @@
+desk_map.erase(2);// 
